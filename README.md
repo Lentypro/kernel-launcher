@@ -1,3 +1,5 @@
+# Our launcher is now called [Fogos Launcher](https://github.com/Fogos-Launcher-Team/fogos-launcher)
+
 # Kernel Launcher 🚀
 
 **Kernel Launcher** is a lightweight, fast, and feature-rich Minecraft launcher built with Electron and Node.js. It is designed for players who are tired of clunky interfaces and want full control over their instances without sacrificing convenience.
